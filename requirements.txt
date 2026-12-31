@@ -1,0 +1,10 @@
+# The versions that the examples were run with. The site itself needs none of them.
+fastapi[standard]==0.170.7
+sqlmodel==0.0.65
+pydantic-settings==2.16.4
+PyJWT==2.15.1
+pwdlib[argon2]==0.4.2
+pytest==9.2.0
+mypy==2.5.0
+ruff==0.17.8
+numpy==2.6.0

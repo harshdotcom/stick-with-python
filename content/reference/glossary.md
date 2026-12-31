@@ -1,0 +1,97 @@
+---
+title: Glossary
+lead: The words of Python and FastAPI in one or two plain sentences each, with the lesson where they are explained.
+---
+## A to C
+
+- **Argument**: what you put into a function when you call it. The opening it goes into is a parameter. [Functions](@functions)
+- **API**: a door through which one program talks to another. A web API answers requests over HTTP. [First API](@first-api)
+- **ASGI**: the agreement on how a Python web server hands a request to an app. [Tiny framework](@project-framework)
+- **Attribute**: something that belongs to an object and is reached with a dot, as in `order.price`. [Attributes](@attributes)
+- **Await**: "wait here, and let others work meanwhile". [Asyncio](@asyncio)
+- **Bool**: the type of `True` and `False`. [True and false](@true-false)
+- **Bug**: a mistake in a program. [Find the mistake](@debugging)
+- **Bytecode**: the small steps into which CPython translates your program before running it. [Bytecode](@bytecode)
+- **Bytes**: a row of numbers from 0 to 255, what files and networks really carry. [Unicode](@unicode)
+- **Call**: run a function by writing brackets after its name. [Functions](@functions)
+- **Class**: a plan from which objects are made. [Classes](@classes)
+- **Closure**: a function that remembers names from the function around it. [Closures](@closures)
+- **Comprehension**: a loop written inside brackets that builds a collection. [Comprehensions](@comprehensions)
+- **Context manager**: an object for `with`, which tidies up at the end even after an error. [Context managers](@context-managers)
+- **Coroutine**: what an `async def` function gives you when you call it. It runs only when it is awaited or made a task. [Asyncio](@asyncio)
+- **CPython**: the usual Python interpreter, written in C. [Bytecode](@bytecode)
+
+## D to G
+
+- **Decorator**: a function that takes a function and gives back a changed one. Written with `@` above a `def`. [Decorators](@decorators)
+- **Dependency**: in FastAPI, a function that runs first and hands its result to your endpoint. [Dependencies](@dependencies)
+- **Dict**: a collection of values, each found by its key. [Dicts](@dicts)
+- **Docstring**: the text under a `def` or `class` that says what it is for. [Functions](@functions)
+- **Duck typing**: what counts is what an object can do, not what it is called. [Protocols](@protocols)
+- **Dunder**: a name with two underscores on both sides, like `__init__`. Python calls it for you. [Special methods](@special-methods)
+- **Endpoint**: one address and method of an API, with the function behind it. [First API](@first-api)
+- **Exception**: an object that says something went wrong. It climbs up the calls until someone catches it. [Exceptions](@exceptions)
+- **Expression**: a piece of code that gives a value, such as `2 + 3`. [F-strings](@fstrings)
+- **Float**: a number with a point, stored nearly exactly. [Numbers](@numbers)
+- **F-string**: text with gaps that Python fills. [F-strings](@fstrings)
+- **Generator**: a function with `yield`, which hands out one value at a time and pauses in between. [Generators](@generators)
+- **GIL**: a lock in the usual CPython build that lets only one thread at a time run Python code. [The GIL](@gil)
+
+## H to M
+
+- **Hash**: a number made from a value, used to find things quickly in dicts and sets. [Equality](@equality)
+- **HTTP**: the language of requests and responses on the web. [HTTP](@http)
+- **Immutable**: cannot be changed after it was made, like text, numbers and tuples. [Text](@text)
+- **Import**: fetch a module so that you can use its names. [Modules](@modules)
+- **Index**: the number of a place in a row. The first is 0. [Lists](@lists)
+- **Inheritance**: a class that takes over what another class has. [Inheritance](@inheritance)
+- **Instance**: an object made from a class. [Classes](@classes)
+- **Interpreter**: the program that reads and runs your code. Here it wears a yellow cap. [First program](@first-program)
+- **Iterable, iterator**: an iterable can be walked along. An iterator is the bookmark that does the walking. [Iterators](@iterators)
+- **JSON**: a text format for data that nearly every language can read. [JSON and CSV](@json-csv)
+- **JWT**: a signed ticket that says who you are. Anyone can read it, nobody can change it unnoticed. [Tokens](@tokens)
+- **Lambda**: a small function without a name. [Functions as values](@function-values)
+- **List**: a row of objects that can grow and shrink. [Lists](@lists)
+- **Method**: a function that belongs to an object and is called with a dot. [Classes](@classes)
+- **Middleware**: a layer that every request and response passes through. [Middleware](@middleware)
+- **Module**: a file with Python code that others can import. [Modules](@modules)
+- **MRO**: the order in which Python looks through the parent classes. [Super](@super)
+- **Mutable**: can be changed after it was made, like lists and dicts. [Aliasing](@aliasing)
+
+## N to R
+
+- **Name**: a tag tied to an object. Other languages say variable. [Names](@names)
+- **Namespace**: a place where names live, for example a module or a call. [Scope](@scope)
+- **None**: the object that means "nothing here". [Return](@return-values)
+- **Object**: everything in Python is one. It has a type, a value and an identity. [Everything is an object](@everything-object)
+- **ORM**: a library that turns database rows into objects and back. [Database](@database)
+- **Package**: a folder of modules, or something you install with pip or uv. [Environments](@venv)
+- **Parameter**: a named opening in a function. [Functions](@functions)
+- **Protocol**: a list of methods that an object must have to fit. [Protocols](@protocols)
+- **Pydantic**: the library that checks and converts data for FastAPI. [Request body](@request-body)
+- **Race condition**: the result depends on who is faster. [Locks](@locks)
+- **Recursion**: a function that calls itself. [Recursion](@recursion)
+- **Reference**: the string from a name, or from a place in a list, to an object. [Aliasing](@aliasing)
+- **Refactoring**: changing how the code looks without changing what it does. [Refactoring](@refactoring)
+- **Regex**: a pattern that describes text. [Regular expressions](@regex)
+
+## S to Z
+
+- **Scope**: the area in which a name can be seen. [Scope](@scope)
+- **Sequence**: a row with places, such as a list, a tuple or a string. [Lists](@lists)
+- **Set**: a collection in which each thing appears once. [Sets](@sets)
+- **Slice**: a piece of a row, cut with `[start:stop]`. [Slicing](@slicing)
+- **Standard library**: the modules that come with Python. [A tour](@stdlib-tour)
+- **String**: text, a row of characters. [Text](@text)
+- **Task**: a coroutine that the event loop runs beside others. [Tasks](@tasks)
+- **Test**: a small program that checks another one. [Testing](@testing)
+- **Thread**: a second line of work inside the same program. [Threads](@threads)
+- **Traceback**: the list of calls that led to an error, the newest one last. [Read the error](@reading-errors)
+- **Tuple**: a fixed group of values. [Tuples](@tuples)
+- **Type**: what kind an object is, and so what it can do. [Everything is an object](@everything-object)
+- **Type hint**: a note that says which type is meant. Python does not enforce it, tools check it. [Type hints](@type-hints)
+- **Unpacking**: taking a group apart into several names. [Unpacking](@unpacking)
+- **uv**: a tool that installs Python versions and packages and manages projects. [Project layout](@project-layout)
+- **Virtual environment**: a separate set of packages for one project. [Environments](@venv)
+- **WebSocket**: a connection that stays open so that both sides can speak at any time. [WebSockets](@websockets)
+- **Yield**: hand out a value and pause. [Generators](@generators)

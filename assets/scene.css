@@ -1,0 +1,9 @@
+/* the drawings: one fixed set of colours on paper, the same in the dark and the light look */
+.scene{display:block;width:100%;height:auto;--k:#17181b;--p:#fbf8ef}
+.scene .l{stroke:#17181b;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}.scene path.l:not([class*="f-"]){fill:none}
+.scene .l-dim{stroke:#a8a396}.scene .l-soft{stroke:#6a675f}.scene .l-r{stroke:#d23b2a}.scene .l-g{stroke:#23804a}.scene .l-b{stroke:#2b6cb0}.scene .l-y{stroke:#d9a400}
+.scene .f-p{fill:#fbf8ef}.scene .f-w{fill:#ffffff}.scene .f-y{fill:#ffd43b}.scene .f-b{fill:#a9d2f3}.scene .f-r{fill:#f9a99b}.scene .f-g{fill:#a8dcb8}.scene .f-k{fill:#17181b}.scene .f-n{fill:none}.scene .f-s{fill:#e9e4d6}
+.scene .d-k{fill:#17181b}.scene .d-r{fill:#d23b2a}.scene .d-b{fill:#2b6cb0}.scene .d-g{fill:#23804a}.scene .d-y{fill:#ffd43b}
+.scene .cut-w{stroke:#fff;stroke-width:3.4;fill:none}.scene .cut-y{stroke:#ffd43b;stroke-width:3.4;fill:none}.scene .cut-r{stroke:#f9a99b;stroke-width:3.4;fill:none}.scene .cut-g{stroke:#a8dcb8;stroke-width:3.4;fill:none}.scene .cut-b{stroke:#a9d2f3;stroke-width:3.4;fill:none}
+.scene text{fill:#17181b;font-size:15px;white-space:pre}.scene .h{font-family:Shantell,"Comic Sans MS",cursive;font-weight:500}.scene .m{font-family:"Geist Mono",ui-monospace,monospace;font-weight:500}
+.scene .t-soft{fill:#5f5c54}.scene .t-dim{fill:#77736a}.scene .t-r{fill:#b52f20}.scene .t-g{fill:#1c6b3d}.scene .t-b{fill:#235a94}.scene .t-w{fill:#fff}

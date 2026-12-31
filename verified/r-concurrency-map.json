@@ -1,0 +1,1 @@
+{"7bb7b3c10770041f":{"stdout":"one by one: 1.2 s\nthreads:    0.4 s\nasyncio:    0.4 s\n","stderr":"","id":"concurrency-map","web":0},"b7339707d80f1c8e":{"stdout":"wait: 0.50 s passed, 0.00 s of work: waiting\ncompute: 0.17 s passed, 0.17 s of work: computing\n","stderr":"","id":"concurrency-map","web":0}}
