@@ -11,6 +11,7 @@ a{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:1.5px
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:var(--r1)}main:focus{outline:0}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--ink);color:var(--bg);padding:10px 14px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
 button,select,input,.btn{font:inherit;color:inherit}
 button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:9px 20px;background:var(--panel);border:0;border-radius:var(--rb);cursor:pointer;text-decoration:none;font-weight:600}
 button:hover{background:var(--line)}

@@ -27,7 +27,8 @@
 
 /* run in the page */
 .live textarea{display:block;width:100%;border:0;background:transparent;color:var(--ink);font:14.5px/1.7 var(--mono);padding:18px 20px;resize:vertical;tab-size:4;white-space:pre;overflow-x:auto;outline-offset:-3px}.live label{display:block;padding:12px 20px 0;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}.live .in{padding:8px 0 12px;min-height:64px}
-.lbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 14px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}.lbar button{min-height:44px;padding:6px 18px;font-size:15px}.lbar .go{background:#ffd43b;color:#17181b}.lbar .go:disabled{opacity:.5}
+.lbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 14px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}.lbar button{min-height:44px;padding:6px 18px;font-size:15px}.lbar .go{margin:0;background:#ffd43b;color:#17181b}
+.qb button{gap:0;white-space:pre}.lbar .go:disabled{opacity:.5}
 .lout{margin:0;padding:14px 20px 18px;background:var(--panel);font:14.5px/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow-y:auto}.lout .er{color:var(--mut);font-weight:400}
 .pg .code{max-width:900px}.pg .live textarea{min-height:240px}.code pre[hidden]{display:none}.code:has(.live)+.out{display:none}
 .docs{margin-top:2.6em;font-size:15px;color:var(--soft)}.docs a{color:var(--ink)}
@@ -55,3 +56,5 @@
 @media(max-width:760px){.tr-grid{grid-template-columns:minmax(0,1fr)}.trace .tr-step p{min-height:4em}}
 @media(max-width:400px){.top .brand{font-size:14.5px}.top button{padding:6px 6px}}
 @media(max-width:560px){:root{--bs:16px}.top button{padding:6px 8px;font-size:14.5px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.cards b{font-size:16px}.cards p{display:none}.qs{gap:0;padding:0 6px}.panel figcaption{padding:12px 15px 14px}.strip .panel,.trace .panel{overflow:hidden}}
+/* inline code inside a panel needs a ground of its own */
+:is(.try,.quiz,.trace,.note) :not(pre)>code{background:var(--deep)}.opts button code{background:var(--panel)!important}
